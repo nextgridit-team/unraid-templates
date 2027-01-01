@@ -2,11 +2,13 @@
 
 [Aegis](https://github.com/nextgridit-team/Aegis-WAF) stands in front of your web apps and blocks attacks before they reach them.
 
-> **Not ready yet.** This template needs changes in Aegis that are still being built ([#911](https://github.com/nextgridit-team/Aegis-WAF/issues/911)). Do not install from it until this note is gone.
+> **Beta.** The template is tested with Docker, but not yet on a real Unraid server. If you try it, please [tell us how it went](https://github.com/nextgridit-team/Aegis-WAF/issues).
+
+This is the short version. The [full guide](https://github.com/nextgridit-team/Aegis-WAF/blob/main/docs/unraid.md) also covers certificates, restoring a backup and removing Aegis.
 
 ## Before you start
 
-You need about 15 minutes, 1 GB of free memory and Docker turned on. Pick a long database password (letters and numbers) and keep it in your password manager.
+You need about 15 minutes, 1 GB of free memory and Docker turned on. Pick a long database password and keep it in your password manager.
 
 ## 1. Make a private network
 
@@ -39,7 +41,7 @@ In **Apps**, search for **aegis-waf**. Set **Network Type** to `aegis`, type the
 
 1. Click the Aegis icon, then **WebUI**.
 2. Your browser warns about the certificate. That is expected: Aegis made its own, and your browser does not know it yet. Continue to the page.
-3. Type the setup code. It is in a file in your `appdata/aegis-waf` folder.
+3. Type the setup code. It is in the file `bootstrap_secret` in your `appdata/aegis-waf` folder.
 4. Create your account.
 
 ## 5. Protect your first app
@@ -57,8 +59,8 @@ To let visitors in from outside, forward these ports on your router to your Unra
 
 ## Updates and backups
 
-- **Update** from the Docker page, like any other app. Make a backup first.
-- **Back up both parts together:** the `appdata/aegis-waf` folder and the database. The folder holds the key that unlocks saved certificates and passwords.
+- **Update** from the Docker page, like any other app. Make a backup first. You get the newest version (`latest`); [the guide](https://github.com/nextgridit-team/Aegis-WAF/blob/main/docs/unraid.md#choose-finished-releases) shows how to take only finished releases.
+- **Back up both parts together**, with both containers stopped: the `appdata/aegis-waf` folder and the database. The folder holds the key that unlocks saved certificates and passwords.
 
 ## Help
 
