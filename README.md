@@ -1,5 +1,14 @@
 # Aegis on Unraid
 
+Two apps are in this collection:
+
+| App | What it does | Guide |
+| --- | --- | --- |
+| **aegis-waf** | Stands in front of your web apps and blocks attacks | on this page |
+| **aegis-ssh-mcp** | Lets an AI agent run approved commands on your Linux hosts over SSH. It has no web page. | [Aegis-SSH-MCP on Unraid](https://github.com/nextgridit-team/Aegis-SSH-MCP/blob/main/docs/unraid.md) |
+
+## Aegis WAF
+
 [Aegis](https://github.com/nextgridit-team/Aegis-WAF) stands in front of your web apps and blocks attacks before they reach them.
 
 > **Beta.** The template is tested with Docker, but not yet on a real Unraid server. If you try it, please [tell us how it went](https://github.com/nextgridit-team/Aegis-WAF/issues).
